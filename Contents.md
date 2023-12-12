@@ -30,13 +30,13 @@ Welcome to the nec-salesforce wiki!
 ### New Recruiters
 * [Adding a new person to the sales team](https://nec.lightning.force.com/lightning/r/0D59J000004ygXxSAI/view)
 ### Existing Users
-* [Handling the Departure of a Recruiter](https://nec.lightning.force.com/lightning/r/0D5Oj000003LhqJKAS/view)
+* [[Handling the Departure of a Recruiter|Handling-the-Departure-of-a-Recruiter]]
 * Handling the Departure of a Recruitment Manager
 * How to set up and work with permissions and permission sets
 * What the manager permission set does
 ### Existing Data Model
-* [Data Model Core Documentation](https://nec.lightning.force.com/lightning/r/0D5Oj000003XtiOKAS/view)
-* [How to Create and Manage Programs](/nec-salesforce/wiki/How-to-Create-and-Manage-Programs)
+* [[Data Model Core Documentation|Core-Documentation:-Managing-Salesforce-Records-for-Recruitment-Processes]]
+* [[How to Create and Manage Programs|How-to-Create-and-Manage-Programs]]
 * How do our forms connect to Salesforce. What is the procedure exactly to help debug when things don’t work.
 * How to create new academic program accounts
 * How to create new terms
