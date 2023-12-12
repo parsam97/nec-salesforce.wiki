@@ -3,7 +3,7 @@ Welcome to the nec-salesforce wiki!
 # Sales documentation
 ### Setup your Salesforce
 * [Set up signature](https://nec.lightning.force.com/lightning/r/0D59J000004GRqTSAW/view)
-* [Granting the Admin Access to Your Account](https://nec.lightning.force.com/0D59J000005hDmKSAU)
+* ][Granting the Admin Access to Your Account|Granting-the-Admin-Access-to-Your-Account-in-case-of-Issue-Resolving]]
 ### Using NEC Salesforce
 * [Navigating and understanding Salesforce](https://nec.lightning.force.com/lightning/r/0D53W00001BhAMpSAN/view)
 * [Audit process](https://nec.lightning.force.com/lightning/r/0D53W00001CC1AXSA1/view)
@@ -28,7 +28,7 @@ Welcome to the nec-salesforce wiki!
 ***
 # Admin documentation
 ### New Recruiters
-* [Adding a new person to the sales team](https://nec.lightning.force.com/lightning/r/0D59J000004ygXxSAI/view)
+* [[Adding a new person to the sales team|Adding-a-New-Person-to-the-Sales-Team]]
 ### Existing Users
 * [[Handling the Departure of a Recruiter|Handling-the-Departure-of-a-Recruiter]]
 * Handling the Departure of a Recruitment Manager
