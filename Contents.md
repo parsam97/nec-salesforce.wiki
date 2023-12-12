@@ -2,13 +2,13 @@ Welcome to the nec-salesforce wiki!
 
 # Sales documentation
 ### Setup your Salesforce
-* [Set up signature](https://nec.lightning.force.com/lightning/r/0D59J000004GRqTSAW/view)
+* [[Set Up Recruiter Signature|Set-Up-Recruiter-Signature]]
 * ][Granting the Admin Access to Your Account|Granting-the-Admin-Access-to-Your-Account-in-case-of-Issue-Resolving]]
 ### Using NEC Salesforce
 * [Navigating and understanding Salesforce](https://nec.lightning.force.com/lightning/r/0D53W00001BhAMpSAN/view)
-* [Audit process](https://nec.lightning.force.com/lightning/r/0D53W00001CC1AXSA1/view)
+* [[How to Audit and the Audit Process|How-to-Audit-and-the-Audit-Process]](https://nec.lightning.force.com/lightning/r/0D53W00001CC1AXSA1/view)
 * [Log a phone call/campus visit](https://nec.lightning.force.com/lightning/r/0D53W00001CCVHYSA5/view)
-* [Importing Emails from Outlook to Salesforce](https://nec.lightning.force.com/lightning/r/0D59J000004tACtSAM/view)
+* [[Importing Emails from Outlook to Salesforce|Importing-Emails-from-Outlook-to-Salesforce]]
 * [[Using the Add Feedback Feature to Record WUAS Feedback|Using-the-Add-Feedback-Feature-to-Record-WUAS-Feedback]]
 * [[Resolving Missing Emails and Tasks on Opportunities Activity Timeline|Resolving-Missing-Emails-and-Tasks-on-Opportunities-Activity-Timeline]]
 * How to do partner recruitment
