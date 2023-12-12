@@ -10,7 +10,7 @@ Welcome to the nec-salesforce wiki!
 * [Log a phone call/campus visit](https://nec.lightning.force.com/lightning/r/0D53W00001CCVHYSA5/view)
 * [Importing Emails from Outlook to Salesforce](https://nec.lightning.force.com/lightning/r/0D59J000004tACtSAM/view)
 * [Using the Add Feedback Feature to Record WUAS Feedback](https://nec.lightning.force.com/lightning/r/0D5Oj000002b0AqKAI/view)
-* [[Resolving-Missing-Emails-and-Tasks-on-Opportunities-Activity-Timeline]]
+* [[Resolving Missing Emails and Tasks on Opportunities Activity Timeline|Resolving-Missing-Emails-and-Tasks-on-Opportunities-Activity-Timeline]]
 * How to do partner recruitment
 * About the requirements system
 * E-Mail records of contacts and why they are important
