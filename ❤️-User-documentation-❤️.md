@@ -1,6 +1,5 @@
 Welcome to the nec-salesforce wiki!
 
-# ❤️ User documentation ❤️
 ## Sales documentation
 ### Setup your Salesforce
 * [Set up signature](https://nec.lightning.force.com/lightning/r/0D59J000004GRqTSAW/view)
