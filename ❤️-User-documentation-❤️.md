@@ -36,7 +36,7 @@ Welcome to the nec-salesforce wiki!
 * What the manager permission set does
 ### Existing Data Model
 * [Data Model Core Documentation](https://nec.lightning.force.com/lightning/r/0D5Oj000003XtiOKAS/view)
-* [How to Create and Manage Programs](/wiki/How-to-Create-and-Manage-Programs)
+* [How to Create and Manage Programs](/nec-salesforce/wiki/How-to-Create-and-Manage-Programs)
 * How do our forms connect to Salesforce. What is the procedure exactly to help debug when things don’t work.
 * How to create new academic program accounts
 * How to create new terms
