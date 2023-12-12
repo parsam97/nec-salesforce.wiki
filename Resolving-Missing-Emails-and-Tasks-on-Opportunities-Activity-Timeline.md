@@ -14,9 +14,9 @@ At times, emails or tasks may not show up on the Opportunities Activity Timeline
 
 1. Navigate to the interaction record that needs correction.
 2. Correct the audit details:
-   - Ensure to add the Recruitment Interest.
-   - Change the Interaction Status to 'New'.
-   - **Important:** Before saving, uncheck the Imported as Activity and Imported as Task.
+   - Ensure to add the `Recruitment Interest`.
+   - Change the `Interaction Status` to `New`.
+   - **Important:** Before saving, uncheck the `Imported as Activity` and `Imported as Task` fields.
 3. Click Save. This re-audit will trigger the creation of a new opportunity, along with new email and task records.
 
 ### Delete Old Records
