@@ -35,7 +35,7 @@ Welcome to the nec-salesforce wiki!
 * How to set up and work with permissions and permission sets
 * What the manager permission set does
 ### Existing Data Model
-* [[Data Model Core Documentation|Core-Documentation:-Managing-Salesforce-Records-for-Recruitment-Processes]]
+<!-- * [[Data Model Core Documentation|Core-Documentation:-Managing-Salesforce-Records-for-Recruitment-Processes]] -->
 * [[How to Create and Manage Programs|How-to-Create-and-Manage-Programs]]
 * How do our forms connect to Salesforce. What is the procedure exactly to help debug when things don’t work.
 * How to create new academic program accounts
