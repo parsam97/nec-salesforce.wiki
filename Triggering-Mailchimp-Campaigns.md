@@ -12,19 +12,47 @@ Salesforce, a customer relationship management tool, is used to store informatio
 
 ## Data Synchronization
 Each day, at 6 p.m., information from Salesforce is updated in MailChimp. This includes:
-- Name and email address.
-- The stage of interaction with the individual (e.g., new contact, existing customer).
+- Name, email address, and other contact-related information.
+- The stage the applicant is in, and other opportunity-related information.
 - The 'Campaign Tracker' value, which is crucial for deciding the email campaign they should receive.
 
 ## Triggering Campaigns in MailChimp
 Once the data is in MailChimp, email campaigns are triggered based on the 'Campaign Tracker' value. This process involves two main steps:
-1. **Creating Campaigns in MailChimp**: You create an email campaign in MailChimp and set it to target individuals based on their 'Campaign Tracker' value from Salesforce.
-2. **Segmenting in Salesforce**: In Salesforce, we define how to segment individuals (e.g., based on their interaction stage) and set the appropriate 'Campaign Tracker' value for each segment.
+1. **Creating Campaigns in MailChimp**: You create an email campaign in MailChimp and set it to target individuals based on their 'Campaign Tracker' value, which comes from Salesforce.
+2. **Segmenting in Salesforce**: In Salesforce, we define how to segment individuals (e.g., based on their opportunity details) and set the appropriate 'Campaign Tracker' value for each segment. We are currently able to segment based on the following opportunity data:
+    * Has Latest Opportunity
+    * Cancellation Reason
+    * Close Date
+    * Closed Lost Picklist
+    * Closed Won Picklist
+    * First Intrc Author
+    * Is Closed
+    * Is Closed Picklist
+    * Is Won
+    * Is Won Picklist
+    * Is Won Text
+    * Next Deadline
+    * Next Target
+    * or Contact Owner Name
+    * Parent Stage
+    * Plan Label
+    * Plan Name
+    * PStage Before Close
+    * Record Type
+    * RecordTypeId
+    * Specialization
+    * Specialization Name
+    * Stage Before Close
+    * Stage Index
+    * StageName
+    * Term Name
+    * Term Start Date
+
 
 ## Handling Different Trigger Mechanisms
 There are two scenarios in which a campaign can be triggered in MailChimp:
 - **Immediate Trigger**: A person is imported into MailChimp with a 'Campaign Tracker' value that immediately qualifies them for a specific campaign.
-- **Delayed Trigger**: A person is initially imported into MailChimp with one 'Campaign Tracker' value, but this value changes later, qualifying them for a different campaign.
+- **Delayed Trigger**: A person is initially imported into MailChimp with some 'Campaign Tracker' value, but this value changes later, qualifying them for a different campaign.
 
 ## When to Create Duplicate Campaigns
 - If there's a possibility that a person could be imported with a 'Campaign Tracker' value that changes later, you might need to create two versions of the same campaign in MailChimp to handle both scenarios.
