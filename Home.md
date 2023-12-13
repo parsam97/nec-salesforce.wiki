@@ -5,9 +5,9 @@ Welcome to the nec-salesforce wiki!
 * [[Set Up Recruiter Signature|Set-Up-Recruiter-Signature]]
 * [[Granting the Admin Access to Your Account|Granting-the-Admin-Access-to-Your-Account-in-case-of-Issue-Resolving]]
 ### Using NEC Salesforce
-* [Navigating and understanding Salesforce](https://nec.lightning.force.com/lightning/r/0D53W00001BhAMpSAN/view)
+* Not linked yet - [Navigating and understanding Salesforce](https://nec.lightning.force.com/lightning/r/0D53W00001BhAMpSAN/view)
 * [[How to Audit and the Audit Process|How-to-Audit-and-the-Audit-Process]]
-* [Log a phone call/campus visit](https://nec.lightning.force.com/lightning/r/0D53W00001CCVHYSA5/view)
+* Not linked yet - [Log a phone call/campus visit](https://nec.lightning.force.com/lightning/r/0D53W00001CCVHYSA5/view)
 * [[Importing Emails from Outlook to Salesforce|Importing-Emails-from-Outlook-to-Salesforce]]
 * [[Using the Add Feedback Feature to Record WUAS Feedback|Using-the-Add-Feedback-Feature-to-Record-WUAS-Feedback]]
 * [[Resolving Missing Emails and Tasks on Opportunities Activity Timeline|Resolving-Missing-Emails-and-Tasks-on-Opportunities-Activity-Timeline]]
@@ -17,8 +17,8 @@ Welcome to the nec-salesforce wiki!
 * How to rectify an incorrect audit
 * How to create a list view
 * ### 2021 migration period
-* [What is prospect migration?](https://nec.lightning.force.com/lightning/r/0D53W000018sd3jSAA/view)
-* [Prospect migration instructions](https://nec.lightning.force.com/lightning/r/0D53W000018shxjSAA/view)
+* Not linked yet - [What is prospect migration?](https://nec.lightning.force.com/lightning/r/0D53W000018sd3jSAA/view)
+* Not linked yet - [Prospect migration instructions](https://nec.lightning.force.com/lightning/r/0D53W000018shxjSAA/view)
 ***
 # Marketing documentation
 ### Mailchimp Use
