@@ -21,12 +21,12 @@ Once the data is in MailChimp, email campaigns are triggered based on the 'Campa
 1. **Segmenting in Salesforce**: In Salesforce, admins will initially define how to segment individuals (e.g., based on their opportunity details) and set the appropriate 'Campaign Tracker' value for each desired segmentation.
 2. **Creating Campaigns in MailChimp**: Then on Mailchimp, you create an email campaign in MailChimp and set it to target individuals based on their 'Campaign Tracker' value, which comes from Salesforce.
 We are currently able to segment based on the following opportunity data:
-    * Has Latest Opportunity
     * Cancellation Reason
     * Close Date
     * Closed Lost
     * Closed Won
     * First Intrc Author
+    * Has Latest Opportunity
     * Is Closed
     * Is Won
     * Next Deadline
@@ -36,13 +36,14 @@ We are currently able to segment based on the following opportunity data:
     * Plan Label
     * Plan Name
     * PStage Before Close
-    * Stage Before Close
-    * Specialization Name
     * Record Type
+    * Specialization Name
+    * Stage Before Close
     * Stage Index
-    * StageName
+    * Stage Name
     * Term Name
     * Term Start Date
+
 
 
 ## Handling Different Trigger Mechanisms
