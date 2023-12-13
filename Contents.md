@@ -3,7 +3,7 @@ Welcome to the nec-salesforce wiki!
 # Sales documentation
 ### Setup your Salesforce
 * [[Set Up Recruiter Signature|Set-Up-Recruiter-Signature]]
-* ][Granting the Admin Access to Your Account|Granting-the-Admin-Access-to-Your-Account-in-case-of-Issue-Resolving]]
+* [[Granting the Admin Access to Your Account|Granting-the-Admin-Access-to-Your-Account-in-case-of-Issue-Resolving]]
 ### Using NEC Salesforce
 * [Navigating and understanding Salesforce](https://nec.lightning.force.com/lightning/r/0D53W00001BhAMpSAN/view)
 * [[How to Audit and the Audit Process|How-to-Audit-and-the-Audit-Process]](https://nec.lightning.force.com/lightning/r/0D53W00001CC1AXSA1/view)
