@@ -9,7 +9,7 @@ Salesforce, a customer relationship management tool, is used to store informatio
 - **MailChimp**: Where we send emails to these individuals.
 - **Synchronization**: The process of updating MailChimp with the latest data from Salesforce.
 - **Campaign Tracker**: A special field in Salesforce that helps us decide which email campaign a person should receive in MailChimp.
-        
+
 ## Data Synchronization
 Each day, at 6 p.m., information from Salesforce is updated in MailChimp. The data sent from Salesforce to Mailchimp are **Contact Records**. Data such as:
 - Name, email address, and other contact-related information.
@@ -18,8 +18,9 @@ Each day, at 6 p.m., information from Salesforce is updated in MailChimp. The da
 
 ## Triggering Campaigns in MailChimp
 Once the data is in MailChimp, email campaigns are triggered based on the 'Campaign Tracker' value. This process involves two main steps:
-1. **Creating Campaigns in MailChimp**: You create an email campaign in MailChimp and set it to target individuals based on their 'Campaign Tracker' value, which comes from Salesforce.
-2. **Segmenting in Salesforce**: In Salesforce, we define how to segment individuals (e.g., based on their opportunity details) and set the appropriate 'Campaign Tracker' value for each segment. We are currently able to segment based on the following opportunity data:
+1. **Segmenting in Salesforce**: In Salesforce, admins will initially define how to segment individuals (e.g., based on their opportunity details) and set the appropriate 'Campaign Tracker' value for each desired segmentation.
+2. **Creating Campaigns in MailChimp**: Then on Mailchimp, you create an email campaign in MailChimp and set it to target individuals based on their 'Campaign Tracker' value, which comes from Salesforce.
+We are currently able to segment based on the following opportunity data:
     * Has Latest Opportunity
     * Cancellation Reason
     * Close Date
@@ -27,22 +28,17 @@ Once the data is in MailChimp, email campaigns are triggered based on the 'Campa
     * Closed Won
     * First Intrc Author
     * Is Closed
-    * Is Closed Picklist
     * Is Won
-    * Is Won Picklist
-    * Is Won Text
     * Next Deadline
     * Next Target
-    * or Contact Owner Name
+    * Owner Name
     * Parent Stage
     * Plan Label
     * Plan Name
     * PStage Before Close
-    * Record Type
-    * RecordTypeId
-    * Specialization
-    * Specialization Name
     * Stage Before Close
+    * Specialization Name
+    * Record Type
     * Stage Index
     * StageName
     * Term Name
