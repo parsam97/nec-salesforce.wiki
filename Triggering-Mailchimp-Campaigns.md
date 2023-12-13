@@ -11,7 +11,7 @@ Salesforce, a customer relationship management tool, is used to store informatio
 - **Campaign Tracker**: A special field in Salesforce that helps us decide which email campaign a person should receive in MailChimp.
 
 ## Data Synchronization
-Each day, at 10 p.m., information from Salesforce is updated in MailChimp. This includes:
+Each day, at 6 p.m., information from Salesforce is updated in MailChimp. This includes:
 - Name and email address.
 - The stage of interaction with the individual (e.g., new contact, existing customer).
 - The 'Campaign Tracker' value, which is crucial for deciding the email campaign they should receive.
