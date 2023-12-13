@@ -6,7 +6,7 @@ Welcome to the nec-salesforce wiki!
 * [[Granting the Admin Access to Your Account|Granting-the-Admin-Access-to-Your-Account-in-case-of-Issue-Resolving]]
 ### Using NEC Salesforce
 * [Navigating and understanding Salesforce](https://nec.lightning.force.com/lightning/r/0D53W00001BhAMpSAN/view)
-* [[How to Audit and the Audit Process|How-to-Audit-and-the-Audit-Process]](https://nec.lightning.force.com/lightning/r/0D53W00001CC1AXSA1/view)
+* [[How to Audit and the Audit Process|How-to-Audit-and-the-Audit-Process]]
 * [Log a phone call/campus visit](https://nec.lightning.force.com/lightning/r/0D53W00001CCVHYSA5/view)
 * [[Importing Emails from Outlook to Salesforce|Importing-Emails-from-Outlook-to-Salesforce]]
 * [[Using the Add Feedback Feature to Record WUAS Feedback|Using-the-Add-Feedback-Feature-to-Record-WUAS-Feedback]]
