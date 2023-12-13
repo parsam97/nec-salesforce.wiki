@@ -1,3 +1,5 @@
+<!-- Add notes from the girls -->
+
 ## Introduction
 This document explains how to use Salesforce data to trigger email campaigns in MailChimp. It is intended for users who may not be very familiar with technical terms.
 
@@ -18,7 +20,13 @@ Each day, at 6 p.m., information from Salesforce is updated in MailChimp. The da
 
 ## Triggering Campaigns in MailChimp
 Once the data is in MailChimp, email campaigns are triggered based on the 'Campaign Tracker' value. This process involves two main steps:
-1. **Segmenting in Salesforce**: In Salesforce, admins will initially define how to segment individuals (e.g., based on their opportunity details) and set the appropriate 'Campaign Tracker' value for each desired segmentation.
+1. **Segmenting in Salesforce**: In Salesforce, admins will initially define how to individuals get segmented (e.g., based on their contact or opportunity details - as you wish) and set the appropriate 'Campaign Tracker' value for each desired segmentation. This is done on the backend in setup by an admin ONCE.
+
+
+<!-- Provide link and screenshot -->
+<!-- You have to refer to Salesforce How to documentation - I will link -->
+
+
 2. **Creating Campaigns in MailChimp**: Then on Mailchimp, you create an email campaign in MailChimp and set it to target individuals based on their 'Campaign Tracker' value, which comes from Salesforce.
 We are currently able to segment based on the following opportunity data:
     * Cancellation Reason
@@ -43,6 +51,7 @@ We are currently able to segment based on the following opportunity data:
     * Stage Name
     * Term Name
     * Term Start Date
+... and all contact and account (business, institiution, etc.) information
 
 
 ## Handling Different Trigger Mechanisms
