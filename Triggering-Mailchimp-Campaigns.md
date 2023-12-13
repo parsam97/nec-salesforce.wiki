@@ -39,11 +39,10 @@ We are currently able to segment based on the following opportunity data:
     * Record Type
     * Specialization Name
     * Stage Before Close
-    * Stage Index
+    * Stage Index // provide map of stage to index
     * Stage Name
     * Term Name
     * Term Start Date
-
 
 
 ## Handling Different Trigger Mechanisms
