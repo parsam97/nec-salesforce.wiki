@@ -9,12 +9,12 @@ Salesforce, a customer relationship management tool, is used to store informatio
 - **MailChimp**: Where we send emails to these individuals.
 - **Synchronization**: The process of updating MailChimp with the latest data from Salesforce.
 - **Campaign Tracker**: A special field in Salesforce that helps us decide which email campaign a person should receive in MailChimp.
-
+        
 ## Data Synchronization
-Each day, at 6 p.m., information from Salesforce is updated in MailChimp. This includes:
+Each day, at 6 p.m., information from Salesforce is updated in MailChimp. The data sent from Salesforce to Mailchimp are **Contact Records**. Data such as:
 - Name, email address, and other contact-related information.
-- The stage the applicant is in, and other opportunity-related information.
-- The 'Campaign Tracker' value, which is crucial for deciding the email campaign they should receive.
+- The stage the applicant is in, and other opportunity information, related to the **Contact record**.
+- The 'Campaign Tracker' value (under the **Contact record**), which is crucial for deciding the email campaign they should receive.
 
 ## Triggering Campaigns in MailChimp
 Once the data is in MailChimp, email campaigns are triggered based on the 'Campaign Tracker' value. This process involves two main steps:
@@ -23,8 +23,8 @@ Once the data is in MailChimp, email campaigns are triggered based on the 'Campa
     * Has Latest Opportunity
     * Cancellation Reason
     * Close Date
-    * Closed Lost Picklist
-    * Closed Won Picklist
+    * Closed Lost
+    * Closed Won
     * First Intrc Author
     * Is Closed
     * Is Closed Picklist
