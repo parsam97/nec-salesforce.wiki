@@ -16,7 +16,7 @@ This guide provides a comprehensive step-by-step process for creating and runnin
 5. **Configure Workflow Settings**:
    - **Workflow Name**: This becomes your automation name.
    - **From Name**: Use a general name like "New European College" to avoid multiple automations for different salespeople. The dynamic content will handle individual email signatures.
-   - **From Email Address**: Use a general email like "admissions@new-european-college.com."
+   - **From Email Address**: Use a general email like "admissions@new-european-college.com".
    - **Personalize the 'To' Field**: Check this option and specify the merge tag for re**cipient name**: |\*FULLNAME\*|
    - **Tracking Settings**: Leave the default settings for tracking opens, clicks, and Google Analytics link tracking. What goes into the Google Analytics Name field depends on what the Google Analytics Admin decides. E-commerce and Clicktail link tracking should be off. Note that Goal tracking and Salesforce stats are not available for classic automations.
 6. **Setting Email Specifics in the Series**:
