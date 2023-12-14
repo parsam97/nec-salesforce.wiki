@@ -44,6 +44,7 @@ Welcome to the nec-salesforce wiki!
 * How to create new academic program accounts
 * How to create new terms
 * How to create new specializations
+* [[Map of Opportunity Stage to Index|Map-of-Opportunity-Stage-to-Index]]
 * Things you can’t do – better call Saulesforce
 ### Miscellaneous operations
 * Bulk updating record ownerships
