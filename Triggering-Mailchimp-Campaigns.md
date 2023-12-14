@@ -10,7 +10,7 @@ Salesforce, a customer relationship management tool, is used to store informatio
 - **Salesforce**: Where we store data about individuals (and everything else regarding recruitment).
 - **MailChimp**: Where we send emails to these individuals.
 - **Synchronization**: The process of updating MailChimp with the latest data from Salesforce.
-- **Campaign Tracker**: A special field in Salesforce that helps us decide which email campaign a person should receive in MailChimp.
+- **Campaign Tracker**: A special field in Salesforce that helps us decide which email campaign a person should receive in MailChimp. For more, see the Exclusive Campaign Tracker Model and How It Works.
 
 ## Data Synchronization
 Each day, at 6 p.m., information from Salesforce is updated in MailChimp. The data sent from Salesforce to Mailchimp are **Contact Records**. Data such as:
@@ -20,7 +20,7 @@ Each day, at 6 p.m., information from Salesforce is updated in MailChimp. The da
 
 ## Triggering Campaigns in MailChimp
 Once the data is in MailChimp, email campaigns are triggered based on the 'Campaign Tracker' value. This process involves two main steps:
-1. **Segmenting in Salesforce**: In Salesforce, admins will initially define how to individuals get segmented (e.g., based on their contact or opportunity details - as you wish) and set the appropriate 'Campaign Tracker' value for each desired segmentation. This is done on the backend in setup by an admin ONCE.
+1. **Segmenting in Salesforce**: In Salesforce, admins will initially define how to individuals get segmented (e.g., based on their contact or opportunity details - as you wish) and set the appropriate 'Campaign Tracker' value for each desired segmentation. This is done on the backend in setup by an admin ONCE, and documented on List of Campaing Names, Their Structure and Segmentations.
 
 
 <!-- Provide link and screenshot -->
@@ -53,9 +53,7 @@ We are currently able to segment based on the following opportunity data:
     * Term Start Date
 ... and all contact and account (business, institiution, etc.) data.
 
-## When to Create Duplicate Campaigns
-- If there's a possibility that a person could be imported with a 'Campaign Tracker' value that changes later, you might need to create two versions of the same campaign in MailChimp to handle both scenarios.
-- If this situation is unlikely, a single campaign version may suffice.
+For step-by-step instructions on setting up and running a campaign on Mailchimp, see the guide.
 
 ## Summary
 To ensure effective email campaign targeting:
