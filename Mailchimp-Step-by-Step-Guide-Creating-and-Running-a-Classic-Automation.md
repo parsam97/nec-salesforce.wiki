@@ -3,6 +3,8 @@
 ## Introduction
 This guide provides a comprehensive step-by-step process for creating and running a classic automation in MailChimp. It's crucial to understand that MailChimp refers to these as "classic automations," not campaigns. This distinction is important for effective utilization of the platform.
 
+By using the design and configuring the settings as suggested here, Mailchimp will take care of moving an individual from one automation to another as their stage (or any other defined field on SF) changes, by way of the abstraction provided by the use of the __Exclusive Campaign Tracker__ model.
+
 ## Preliminary Steps
 - **Determine the Automation Name**: Before initiating the process, decide on the automation's name, which should align with your automation objectives. Refer to [[List of Automation Names; their Structure, and their Segmentations|List-of-Automation-Names-their-Structure-and-their-Segmentations]] to find the name.
 - **Decide on the Automation's Outcome**: Ascertain whether the automation will lead to the closure of SF opportunities and archiving in MailChimp. This is particularly relevant for automations targeting WOT prospects.
