@@ -20,7 +20,7 @@ Each day, at 6 p.m., information from Salesforce is updated in MailChimp. The da
 
 ## Triggering Campaigns in MailChimp
 Once the data is in MailChimp, email campaigns are triggered based on the 'Campaign Tracker' value. This process involves two main steps:
-1. **Segmenting in Salesforce**: In Salesforce, admins will initially define how to individuals get segmented (e.g., based on their contact or opportunity details - as you wish) and set the appropriate 'Campaign Tracker' value for each desired segmentation. This is done on the backend in setup by an admin ONCE, and documented on [[List of Campaing Names, Their Structure and Segmentations|List-of-Automation-Names-their-Structure-and-their-Segmentations]].
+1. **Segmenting in Salesforce**: In Salesforce, admins will initially define how to individuals get segmented (e.g., based on their contact or opportunity details - as you wish) and set the appropriate 'Campaign Tracker' value for each desired segmentation. This is done on the backend in setup by an admin ONCE, and documented on [[List-of-Automation-Names-their-Structure-and-their-Segmentations]].
 
 
 <!-- Provide link and screenshot -->
