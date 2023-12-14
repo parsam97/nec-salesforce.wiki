@@ -7,7 +7,7 @@ This document explains how to use Salesforce data to trigger email campaigns in 
 Salesforce, a customer relationship management tool, is used to store information about individuals, including their email addresses. This information is automatically transferred (synchronized) to MailChimp, a platform for sending email campaigns, every day at 6 p.m.
 
 ## Key Terms
-- **Salesforce**: Where we store data about individuals.
+- **Salesforce**: Where we store data about individuals (and everything else regarding recruitment).
 - **MailChimp**: Where we send emails to these individuals.
 - **Synchronization**: The process of updating MailChimp with the latest data from Salesforce.
 - **Campaign Tracker**: A special field in Salesforce that helps us decide which email campaign a person should receive in MailChimp.
@@ -51,13 +51,7 @@ We are currently able to segment based on the following opportunity data:
     * Stage Name
     * Term Name
     * Term Start Date
-... and all contact and account (business, institiution, etc.) information
-
-
-## Handling Different Trigger Mechanisms
-There are two scenarios in which a campaign can be triggered in MailChimp:
-- **Immediate Trigger**: A person is imported into MailChimp with a 'Campaign Tracker' value that immediately qualifies them for a specific campaign.
-- **Delayed Trigger**: A person is initially imported into MailChimp with some 'Campaign Tracker' value, but this value changes later, qualifying them for a different campaign.
+... and all contact and account (business, institiution, etc.) data.
 
 ## When to Create Duplicate Campaigns
 - If there's a possibility that a person could be imported with a 'Campaign Tracker' value that changes later, you might need to create two versions of the same campaign in MailChimp to handle both scenarios.
@@ -68,5 +62,4 @@ To ensure effective email campaign targeting:
 - Ensure Salesforce data, especially the 'Campaign Tracker' field, is accurately set based on individual segmentation.
 - Synchronize Salesforce data with MailChimp daily.
 - In MailChimp, create campaigns targeting the 'Campaign Tracker' values.
-- Be aware of the trigger scenarios and create campaign duplicates in MailChimp if necessary.
 - Remember, the effectiveness of your email campaigns in MailChimp largely depends on the accuracy and timeliness of the Salesforce data you use.
