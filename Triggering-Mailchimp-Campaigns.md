@@ -1,7 +1,7 @@
 <!-- Add notes from the girls -->
 
 ## Introduction
-This document explains how to use Salesforce data to trigger email campaigns in MailChimp. It is intended for users who may not be very familiar with technical terms.
+This document explains how to use Salesforce data to trigger email campaigns in MailChimp.
 
 ## Overview
 Salesforce, a customer relationship management tool, is used to store information about individuals, including their email addresses. This information is automatically transferred (synchronized) to MailChimp, a platform for sending email campaigns, every day at 6 p.m.
