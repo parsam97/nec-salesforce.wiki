@@ -24,8 +24,8 @@ By using the design and configuring the settings as suggested here, Mailchimp wi
 6. **Setting Email Specifics in the Series**:
    - **Trigger for the First Email**: Ensure it's set to "Changes in a Subscriber's Audience Field" with the field being "Exclusive Campaign Tracker" and the condition being the name of your campaign.
    - **Scheduling**: Set to send emails every day at 6.45 PM Berlin time, considering Salesforce-Mailchimp synchronization schedules.
-   - **Filter by Segment or Tag**: Set to "Contact Match the Following Conditions" with the condition being "Exclusive Campaign Trigger" is the automation name.
-   - **Post-Send Action for the Last Email**: Set to "None" unless the automation is intended to close opportunities and archive contacts on Mailchimp. In such cases, configure the post-send action to update a merge field, the "To Be Archived" merge field, to "Yes" on the final email of the series.
+   - **Filter by Segment or Tag**: Set to "Contact Match the Following Conditions" with the condition being "Exclusive Campaign Trigger" is the automation name. This is what ensures the recipient still matches the conditions on the time of sending this email in the series. If not, they effectively exit out from the automation.
+   - **Post-Send Action for the Last Email**: Set to "None" unless the automation is intended to close opportunities and archive contacts on Mailchimp. In such cases, configure the post-send action to update a merge field, the "To Be Archived" merge field, to "Yes" on the final email of the series. Then, the responsible person archives them on Mailchimp, sets MC Archived to ticked on Salesforce and closes their opportunity on Salesforce (if not done already).
 7. **Configure Subsequent Emails in the Series**: For emails following the first, set the trigger to "Previous Email Sent" with a custom delay, usually some number of days. The delay and specific settings will depend on the objectives of your automation.
 
 ## Finalize and Start the Automation
