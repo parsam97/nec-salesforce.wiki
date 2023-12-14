@@ -25,6 +25,7 @@ Welcome to the nec-salesforce wiki!
 * Seeing the difference between hard and soft bounces on MC vs other areas?
 * When the newsletter is not showing up on SF but is sent out on MC, how do we fix it?
 * [[Triggering Mailchimp Campaigns|Triggering-Mailchimp-Campaigns]]
+* [[MailChimp Step-by-Step Guide: Creating and Running a Classic Automation|Mailchimp-Step-by-Step-Guide-Creating-and-Running-a-Classic-Automation]]
 ***
 # Admin documentation
 ### New Recruiters
