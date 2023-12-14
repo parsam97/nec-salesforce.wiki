@@ -14,16 +14,16 @@ This guide provides a comprehensive step-by-step process for creating and runnin
 3. **Select Automation Type**: In the "Create an Automation Email" section, go to the "Subscriber Activity" tab and choose "Respond to Subscriber Updates."
 4. **Choose the Automation Trigger**: Click on "Audience Field Change" and select "Respond to Subscriber Updates." Enter the pre-decided automation name and choose "Everyone on Salesforce" as your audience.
 5. **Configure Workflow Settings**:
-   - Workflow Name: This becomes your automation name.
-   - From Name: Use a general name like "New European College" to avoid multiple automations for different salespeople. The dynamic content will handle individual email signatures.
-   - From Email Address: Use a general email like "admissions@new-european-college.com."
-   - Personalize the 'To' Field: Check this option and specify the merge tag for recipient name: |\*FULLNAME\*|
-   - Tracking Settings: Leave the default settings for tracking opens, clicks, and Google Analytics link tracking. What goes into the Google Analytics Name field depends on what the Google Analytics Admin decides. E-commerce and Clicktail link tracking should be off. Note that Goal tracking and Salesforce stats are not available for classic automations.
+   - **Workflow Name**: This becomes your automation name.
+   - **From Name**: Use a general name like "New European College" to avoid multiple automations for different salespeople. The dynamic content will handle individual email signatures.
+   - **From Email Address**: Use a general email like "admissions@new-european-college.com."
+   - **Personalize the 'To' Field**: Check this option and specify the merge tag for re**cipient name**: |\*FULLNAME\*|
+   - **Tracking Settings**: Leave the default settings for tracking opens, clicks, and Google Analytics link tracking. What goes into the Google Analytics Name field depends on what the Google Analytics Admin decides. E-commerce and Clicktail link tracking should be off. Note that Goal tracking and Salesforce stats are not available for classic automations.
 6. **Setting Email Specifics in the Series**:
-   - Trigger for the First Email: Ensure it's set to "Changes in a Subscriber's Audience Field" with the field being "Exclusive Campaign Tracker" and the condition being the name of your campaign.
-   - Scheduling: Set to send emails every day at 6.45 PM Berlin time, considering Salesforce-Mailchimp synchronization schedules.
-   - Filter by Segment or Tag: Set to "Contact Match the Following Conditions" with the condition being "Exclusive Campaign Trigger" is the automation name.
-   - Post-Send Action for the Last Email: Set to "None" unless the automation is intended to close opportunities and archive contacts on Mailchimp. In such cases, configure the post-send action to update a merge field, the "To Be Archived" merge field, to "Yes" on the final email of the series.
+   - **Trigger for the First Email**: Ensure it's set to "Changes in a Subscriber's Audience Field" with the field being "Exclusive Campaign Tracker" and the condition being the name of your campaign.
+   - **Scheduling**: Set to send emails every day at 6.45 PM Berlin time, considering Salesforce-Mailchimp synchronization schedules.
+   - **Filter by Segment or Tag**: Set to "Contact Match the Following Conditions" with the condition being "Exclusive Campaign Trigger" is the automation name.
+   - **Post-Send Action for the Last Email**: Set to "None" unless the automation is intended to close opportunities and archive contacts on Mailchimp. In such cases, configure the post-send action to update a merge field, the "To Be Archived" merge field, to "Yes" on the final email of the series.
 7. **Configure Subsequent Emails in the Series**: For emails following the first, set the trigger to "Previous Email Sent" with a custom delay, usually some number of days. The delay and specific settings will depend on the objectives of your automation.
 
 ## Finalize and Start the Automation
