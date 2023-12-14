@@ -26,6 +26,7 @@ Welcome to the nec-salesforce wiki!
 * When the newsletter is not showing up on SF but is sent out on MC, how do we fix it?
 * [[Triggering Mailchimp Campaigns|Triggering-Mailchimp-Campaigns]]
 * [[MailChimp Step-by-Step Guide: Creating and Running a Classic Automation|Mailchimp-Step-by-Step-Guide-Creating-and-Running-a-Classic-Automation]]
+* [[The Exclusive Campaign Tracker Model and How It Works|The-Exclusive-Campaign-Tracker-Model-and-How-It-Works]]
 * [[List of Automation Names; their Structure, and their Segmentations|List-of-Automation-Names-their-Structure-and-their-Segmentations]]
 ***
 # Admin documentation
