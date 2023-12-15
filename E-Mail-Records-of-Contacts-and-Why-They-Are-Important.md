@@ -6,10 +6,14 @@ This article provides a detailed explanation of the significance of email record
 
 In Salesforce, managing contact information efficiently is crucial for maintaining accurate data and facilitating effective communication. The `Email Address` object plays a pivotal role in this context, as it allows for the storage of multiple email addresses associated with a single contact.
 
-## Importance of Email Records
+## Importance of Email Address Records
 
 1. **Multiple Email Addresses**: Contacts can have numerous email addresses. This flexibility is essential for capturing all possible communication channels of a contact.
 2. **Email Auditing**: When an interaction (such as an email) is received, Salesforce matches the interaction by matching the email address with the corresponding contact. This process is very relevant to the correct association between email addresses and contacts.
+
+## Where to find Email Address Records
+
+![emailaddresses](https://github.com/parsam97/nec-salesforce/assets/32430185/5d6094e4-eb38-4542-b994-955e60e61368)
 
 ## Potential Issues and Solutions
 
