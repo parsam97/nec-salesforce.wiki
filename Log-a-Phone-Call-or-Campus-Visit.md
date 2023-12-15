@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 If you receive a call or a campus visit (or have any other interaction with a student in a non-digital environment), it needs to be logged.
 
