@@ -13,7 +13,7 @@ In Salesforce, managing contact information efficiently is crucial for maintaini
 
 ## Where to find Email Address Records
 
-![emailaddresses](https://github.com/parsam97/nec-salesforce/assets/32430185/5d6094e4-eb38-4542-b994-955e60e61368)
+![emailaddresses_defaced](https://github.com/parsam97/nec-salesforce/assets/32430185/7fd0dfe8-b3e3-4c25-9d14-6bf81e10df09)
 
 ## Potential Issues and Solutions
 
