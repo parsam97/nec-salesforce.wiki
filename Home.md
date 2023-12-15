@@ -5,7 +5,7 @@ Welcome to the nec-salesforce wiki!
 * [[Set Up Recruiter Signature|Set-Up-Recruiter-Signature]]
 * [[Granting the Admin Access to Your Account|Granting-the-Admin-Access-to-Your-Account-in-case-of-Issue-Resolving]]
 ### Using NEC Salesforce
-* Not linked yet - [Navigating and understanding Salesforce](https://nec.lightning.force.com/lightning/r/0D53W00001BhAMpSAN/view)
+* [Navigating and Understanding Salesforce|Navigating-and-Understanding-Salesforce]
 * [[How to Audit and the Audit Process|How-to-Audit-and-the-Audit-Process]]
 * Not linked yet - [Log a phone call/campus visit](https://nec.lightning.force.com/lightning/r/0D53W00001CCVHYSA5/view)
 * [[Importing Emails from Outlook to Salesforce|Importing-Emails-from-Outlook-to-Salesforce]]
@@ -16,7 +16,7 @@ Welcome to the nec-salesforce wiki!
 * E-Mail records of contacts and why they are important
 * How to rectify an incorrect audit
 * How to create a list view and bulk edit any kind of record
-* ### 2021 migration period
+### 2021 migration period
 * Not linked yet - [What is prospect migration?](https://nec.lightning.force.com/lightning/r/0D53W000018sd3jSAA/view)
 * Not linked yet - [Prospect migration instructions](https://nec.lightning.force.com/lightning/r/0D53W000018shxjSAA/view)
 ***
