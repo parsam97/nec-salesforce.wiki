@@ -33,32 +33,51 @@ Welcome to the nec-salesforce wiki!
 ### 2021 migration period
 * [[Prospect Migration and How To|Prospect-Migration-and-How-To]]
 
-# Marketing documentation
-### Mailchimp Use
-* Seeing the difference between hard and soft bounces on MC vs other areas?
-* When the newsletter is not showing up on SF but is sent out on MC, how do we fix it?
-* [[Triggering Mailchimp Campaigns|Triggering-Mailchimp-Campaigns]]
-* [[MailChimp Step-by-Step Guide: Creating and Running a Classic Automation|Mailchimp-Step-by-Step-Guide-Creating-and-Running-a-Classic-Automation]]
-* [[The Exclusive Campaign Tracker Model and How It Works|The-Exclusive-Campaign-Tracker-Model-and-How-It-Works]]
-* [[List of Automation Names; their Structure, and their Segmentations|List-of-Automation-Names;-their-Structure,-and-their-Segmentations]]
 ***
-# Admin documentation
-### New Recruiters
-* [[Adding a new person to the sales team|Adding-a-New-Person-to-the-Sales-Team]]
-### Existing Users
-* [[Handling the Departure of a Recruiter|Handling-the-Departure-of-a-Recruiter]]
-* Handling the Departure of a Recruitment Manager
-* How to set up and work with permissions and permission sets
-* What the manager permission set does
-### Existing Data Model
-<!-- * [[Data Model Core Documentation|Core-Documentation:-Managing-Salesforce-Records-for-Recruitment-Processes]] -->
-* [[How to Create and Manage Programs|How-to-Create-and-Manage-Programs]]
-* How do our forms connect to Salesforce. What is the procedure exactly to help debug when things don’t work.
-* How to create new academic program accounts
-* How to create new terms
-* How to create new specializations
-* [[Map of Opportunity Stage to Index|Map-of-Opportunity-Stage-to-Index]]
-* Things you can’t do – better call Saulesforce
-### Miscellaneous operations
-* Bulk updating record ownerships
-* Connection with Facebook
+
+# Marketing Documentation
+
+## Mailchimp Use
+- **Understanding Mailchimp Bounces**
+  - [Seeing the Difference Between Hard and Soft Bounces on MC vs Other Areas](Seeing-the-Difference-Between-Hard-and-Soft-Bounces-on-MC-vs-Other-Areas)
+
+- **Newsletter and Salesforce Integration**
+  - [How to Import MC Email Sent But Not Showing Up on SF](How-to-Import-MC-Email-Sent-But-Not-Showing-Up-on-SF)
+
+- **Campaign Management in Mailchimp**
+  - [Triggering Mailchimp Campaigns](Triggering-Mailchimp-Campaigns)
+  - [MailChimp Step-by-Step Guide: Creating and Running a Classic Automation](Mailchimp-Step-by-Step-Guide-Creating-and-Running-a-Classic-Automation)
+
+- **Advanced Mailchimp Features**
+  - [The Exclusive Campaign Tracker Model and How It Works](The-Exclusive-Campaign-Tracker-Model-and-How-It-Works)
+  - [List of Automation Names; Their Structure, and Their Segmentations](List-of-Automation-Names;-their-Structure,-and-their-Segmentations)
+
+***
+
+# Admin Documentation
+
+## New Recruiters Management
+- **Onboarding New Team Members**
+  - [Adding a New Person to the Sales Team](Adding-a-New-Person-to-the-Sales-Team)
+
+## Existing Users Management
+- **Handling Departures and Permissions**
+  - [Handling the Departure of a Recruiter](Handling-the-Departure-of-a-Recruiter)
+  - [Handling the Departure of a Recruitment Manager](Handling-the-Departure-of-a-Recruitment-Manager)
+  - [How to Set Up and Work with Permissions and Permission Sets](How-to-Set-Up-and-Work-with-Permissions-and-Permission-Sets)
+  - [What the Manager Permission Set Does](What-the-Manager-Permission-Set-Does)
+
+## Existing Data Model
+- **Data Structure and Program Management**
+  - [How to Create and Manage Programs](How-to-Create-and-Manage-Programs)
+  - [Gravity Forms Integration and Debugging Steps](Gravity-Forms-Integration-and-Debugging-Steps)
+  - [How to Create New Academic Program Accounts](How-to-Create-New-Academic-Program-Accounts)
+  - [How to Create New Terms](How-to-Create-New-Terms)
+  - [How to Create New Specializations](How-to-Create-New-Specializations)
+  - [Map of Opportunity Stage to Index](Map-of-Opportunity-Stage-to-Index)
+  - [Things You Can’t Do – Better Call Saulesforce](Things-You-Can’t-Do-–-Better-Call-Saulesforce)
+
+## Miscellaneous Operations
+- **Bulk Operations and External Integrations**
+  - [Bulk Updating Record Ownerships](Bulk-Updating-Record-Ownerships)
+  - [Connection with Facebook](Connection-with-Facebook)
