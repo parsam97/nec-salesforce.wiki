@@ -62,7 +62,7 @@ Now that you see some records, you can start to see how the user interface (UI) 
 
 To open any record in Salesforce, you should first navigate to its object page. In the example, we have navigated to the Interactions object page. To open any interaction record, click on its Name (underlined red below). In the example below, it is called Interaction Name on the column. Clicking on that link would take you to the record itself.
 
-![listview](https://github.com/parsam97/nec-salesforce/assets/32430185/0892c04b-6c82-4581-bbc7-e6716d1d900a)
+![listview](https://github.com/parsam97/nec-salesforce/assets/32430185/9e4debdb-dd90-46c1-90b9-a13bf43acbb0)
 
 Please note: clicking on the Contact link (underlined light purple) would take you to the Contact record related to this interaction record. The same is true for the Opportunity link (underlined yellow).
 
