@@ -13,6 +13,7 @@ There are two ways to log an interaction and they depend on whether the individu
 ## If the Individual Is Already in the System
 1. Find their existing Contact or Opportunity record and open it. In there, you will find the New Interaction button on the top right.
 2. Click on the button (circled red below)
+![newInteractionForExistingOpp](https://github.com/parsam97/nec-salesforce/assets/32430185/b01e82c5-ca71-4e9a-8027-5ae5ae624556)
 3. Fill in details
 4. Specify the channel in which the interaction takes place
 5. Specify the contact with whom you interact
