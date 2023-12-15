@@ -5,7 +5,7 @@ Welcome to the nec-salesforce wiki!
 * [[Set Up Recruiter Signature|Set-Up-Recruiter-Signature]]
 * [[Granting the Admin Access to Your Account|Granting-the-Admin-Access-to-Your-Account-in-case-of-Issue-Resolving]]
 ### Using NEC Salesforce
-* [Navigating and Understanding Salesforce|Navigating-and-Understanding-Salesforce]
+* [[Navigating and Understanding Salesforce|Navigating-and-Understanding-Salesforce]]
 * [[How to Audit and the Audit Process|How-to-Audit-and-the-Audit-Process]]
 * Not linked yet - [Log a phone call/campus visit](https://nec.lightning.force.com/lightning/r/0D53W00001CCVHYSA5/view)
 * [[Importing Emails from Outlook to Salesforce|Importing-Emails-from-Outlook-to-Salesforce]]
