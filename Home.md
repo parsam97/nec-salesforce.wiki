@@ -7,7 +7,7 @@ Welcome to the nec-salesforce wiki!
 ### Using NEC Salesforce
 * [[Navigating and Understanding Salesforce|Navigating-and-Understanding-Salesforce]]
 * [[How to Audit and the Audit Process|How-to-Audit-and-the-Audit-Process]]
-* [[Log a phone call/campus visit|Log-a-Phone-Call-Campus-Visit]]
+* [[Log a phone call or campus visit|Log-a-Phone-Call-or-Campus-Visit]]
 * [[Importing Emails from Outlook to Salesforce|Importing-Emails-from-Outlook-to-Salesforce]]
 * [[Using the Add Feedback Feature to Record WUAS Feedback|Using-the-Add-Feedback-Feature-to-Record-WUAS-Feedback]]
 * [[Resolving Missing Emails and Tasks on Opportunities Activity Timeline|Resolving-Missing-Emails-and-Tasks-on-Opportunities-Activity-Timeline]]
