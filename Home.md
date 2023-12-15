@@ -27,7 +27,7 @@ Welcome to the nec-salesforce wiki!
 * [[Triggering Mailchimp Campaigns|Triggering-Mailchimp-Campaigns]]
 * [[MailChimp Step-by-Step Guide: Creating and Running a Classic Automation|Mailchimp-Step-by-Step-Guide-Creating-and-Running-a-Classic-Automation]]
 * [[The Exclusive Campaign Tracker Model and How It Works|The-Exclusive-Campaign-Tracker-Model-and-How-It-Works]]
-* [[List of Automation Names; their Structure, and their Segmentations|List-of-Automation-Names-their-Structure-and-their-Segmentations]]
+* [[List of Automation Names; their Structure, and their Segmentations|List-of-Automation-Names;-their-Structure,-and-their-Segmentations]]
 ***
 # Admin documentation
 ### New Recruiters
