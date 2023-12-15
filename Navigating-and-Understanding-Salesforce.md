@@ -37,14 +37,14 @@ Clicking on the 9 dots to the very left opens the App Launcher. Through the App 
 ## Finding the object you're looking for to see its records
 
 Clicking on the dropdown circled red above ⬆️ shows you a list of items.
-- Some are lightning pages e.g. Home, Handle Your Recruitment, Migration Report
+- Some are lightning pages e.g. Home, Applicant Dashboards, Tasks and Follow-ups Dashboards
 - and some are object pages e.g. Interactions, Opportunities, Tasks.
 
 ❗️ Note ❗️ The Learning Salesforce item is a link which will refresh the page. If you are in the middle of drafting an email, a page refresh will discard your draft/work, which nobody likes. Please pay attention to that so you don't lose your work.
 
 To go to a particular object's page, just click on the dropdown circled red above ⬆️ and click on the object you want in the list. If you can't find the object there, click on the App Launcher and search for it.
 
--- Follow along --
+### Follow along
 
 For the example, we are navigating to the Interaction object. You can follow along by navigating to it as well.
 
