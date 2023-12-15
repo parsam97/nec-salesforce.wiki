@@ -31,7 +31,7 @@ Welcome to the nec-salesforce wiki!
   - [About the Requirements System](About-the-Requirements-System)
 
 ### 2021 migration period
-* [[Prospect Migration and How To|Prospect-Migration-and-How-To]]
+* [Prospect Migration and How To](Prospect-Migration-and-How-To)
 
 ***
 
