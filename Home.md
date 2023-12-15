@@ -11,24 +11,24 @@ Welcome to the nec-salesforce wiki!
 - **Basic Navigation and Features**
   - [Navigating and Understanding Salesforce](Navigating-and-Understanding-Salesforce)
   - [Using the Add Feedback Feature to Record WUAS Feedback](Using-the-Add-Feedback-Feature-to-Record-WUAS-Feedback)
-  - [How to Create a List View and Bulk Edit Any Kind of Record](/#)
+  - [How to Create a List View and Bulk Edit Any Kind of Record](Undone)
 
 - **Communication and Record Keeping**
   - [Log a Phone Call or Campus Visit](Log-a-Phone-Call-or-Campus-Visit)
   - [Importing Emails from Outlook to Salesforce](Importing-Emails-from-Outlook-to-Salesforce)
-  - [E-Mail Records of Contacts and Why They Are Important](/#)
+  - [E-Mail Records of Contacts and Why They Are Important](Undone)
 
 - **Auditing and Analysis**
   - [How to Audit and the Audit Process](How-to-Audit-and-the-Audit-Process)
-  - [How to Rectify an Incorrect Audit](/#)
+  - [How to Rectify an Incorrect Audit](Undone)
 
 - **Problem Solving and Corrections**
   - [Resolving Missing Emails and Tasks on Opportunities Activity Timeline](Resolving-Missing-Emails-and-Tasks-on-Opportunities-Activity-Timeline)
 
 ## Opportunity Management and Sales Processes
 - **Partner Recruitment and Requirements**
-  - [How to do Partner Recruitment](/#)
-  - [About the Requirements System](/#)
+  - [How to do Partner Recruitment](Undone)
+  - [About the Requirements System](Undone)
 
 ### 2021 migration period
 * [[Prospect Migration and How To|Prospect-Migration-and-How-To]]
