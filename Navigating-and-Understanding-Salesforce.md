@@ -25,7 +25,7 @@ Using Salesforce is a process that involves editing and saving records.
 
 But how can you find which records to edit and save? That's what you will see below. ⬇️
 
-## Finding the Back Office app
+## 1. Finding the Back Office app
 
 Salesforce is accessed through apps contained within it. As a recruiter at NEC, your primary app to use is the Back Office app. That's because we (the recruiters) are at the back office of the NEC campus 😊
 In order to use Salesforce as a recruiter, make sure you're on the Back Office app. You can see which app you're on by looking at what is written at the top left of your screen. See the underlined red below:
@@ -34,7 +34,7 @@ In order to use Salesforce as a recruiter, make sure you're on the Back Office a
 
 Clicking on the 9 dots to the very left opens the App Launcher. Through the App Launcher, you can navigate to the Back Office app, if you're not on it already.
 
-## Finding the object you're looking for to see its records
+## 2. Finding the object you're looking for to see its records
 
 Clicking on the dropdown circled red above ⬆️ shows you a list of items.
 - Some are lightning pages e.g. Home, Applicant Dashboards, Tasks and Follow-ups Dashboards
@@ -58,13 +58,13 @@ Once you're on the object's page, make sure to adjust the list view by clicking 
 
 Now that you see some records, you can start to see how the user interface (UI) slightly resembles an Excel file's UI.
 
-## Opening a record
+## 3. Opening a record
 
 To open any record in Salesforce, you should first navigate to its object page. In the example, we have navigated to the Interactions object page. To open any interaction record, click on its Name (underlined red below). In the example below, it is called Interaction Name on the column. Clicking on that link would take you to the record itself.
 
 ![listview](https://github.com/parsam97/nec-salesforce/assets/32430185/9e4debdb-dd90-46c1-90b9-a13bf43acbb0)
 
-Please note: clicking on the Contact link (underlined light purple) would take you to the Contact record related to this interaction record. The same is true for the Opportunity link (underlined yellow).
+_Please note: clicking on the Contact link (underlined light purple) would take you to the Contact record related to this interaction record. The same is true for the Opportunity link (underlined yellow)._
 
 Now, you can repeat the same process (starting from clicking on the object in the drop down in the first image) for any other object and you can find its records, edit/save them, and complete your work.
 
