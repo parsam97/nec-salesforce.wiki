@@ -10,27 +10,29 @@ Welcome to the nec-salesforce wiki!
 ## Daily Operations and Usage
 - **Basic Navigation and Features**
   - [Navigating and Understanding Salesforce](Navigating-and-Understanding-Salesforce)
-  - [Using the Add Feedback Feature to Record WUAS Feedback](Using-the-Add-Feedback-Feature-to-Record-WUAS-Feedback)
   - [How to Create a List View and Bulk Edit Any Kind of Record](How-to-Create-a-List-View-and-Bulk-Edit-Any-Kind-of-Record)
+  - [Using the Add Feedback Feature to Record WUAS Feedback](Using-the-Add-Feedback-Feature-to-Record-WUAS-Feedback)
 
-- **Communication and Record Keeping**
-  - [Log a Phone Call or Campus Visit](Log-a-Phone-Call-or-Campus-Visit)
-  - [Importing Emails from Outlook to Salesforce](Importing-Emails-from-Outlook-to-Salesforce)
+- **Using our Salesforce to Recruit for NEC**
+  ### General Workflow
+  - [How to Audit and the Audit Process](How-to-Audit-and-the-Audit-Process)
+  - [About the Requirements System](About-the-Requirements-System)
+  - [Logging a Live Interaction (Phone Call or Campus Visit)](Log-a-Phone-Call-or-Campus-Visit)
   - [E-Mail Records of Contacts and Why They Are Important](E-Mail-Records-of-Contacts-and-Why-They-Are-Important)
 
-- **Auditing and Analysis**
-  - [How to Audit and the Audit Process](How-to-Audit-and-the-Audit-Process)
+  ### Student Recruitment
+  - [Progressing Applicants through the Student Application Sales Process](Progressing-Applicants-through-the-Student-Application-Sales-Process)
+
+  ### Partner Recruitment
+  - [Progressing Agents and Agencies through the Partner Recruitment Sales Process](Progressing-Agents-and-Agencies-through-the-Partner-Recruitment-Sales-Process)
+
+  ### Problem Solving
   - [How to Rectify an Incorrect Audit](How-to-Rectify-an-Incorrect-Audit)
-
-- **Problem Solving and Corrections**
+  - [Importing Missing Emails from Outlook to Salesforce](Importing-Emails-from-Outlook-to-Salesforce)
   - [Resolving Missing Emails and Tasks on Opportunities Activity Timeline](Resolving-Missing-Emails-and-Tasks-on-Opportunities-Activity-Timeline)
+  - [Resolving Emails Sent On Mailchimp Not Appearing on Salesforce](How-to-Import-MC-Email-Sent-But-Not-Showing-Up-on-SF)
 
-## Opportunity Management and Sales Processes
-- **Partner Recruitment and Requirements**
-  - [How to do Partner Recruitment](How-to-do-Partner-Recruitment)
-  - [About the Requirements System](About-the-Requirements-System)
-
-### 2021 migration period
+## 2021 Migration Period
 * [Prospect Migration and How To](Prospect-Migration-and-How-To)
 
 ***
@@ -38,19 +40,16 @@ Welcome to the nec-salesforce wiki!
 # Marketing Documentation
 
 ## Mailchimp Use
-- **Understanding Mailchimp Bounces**
-  - [Seeing the Difference Between Hard and Soft Bounces on MC vs Other Areas](Seeing-the-Difference-Between-Hard-and-Soft-Bounces-on-MC-vs-Other-Areas)
-
-- **Newsletter and Salesforce Integration**
-  - [How to Import MC Email Sent But Not Showing Up on SF](How-to-Import-MC-Email-Sent-But-Not-Showing-Up-on-SF)
+- **Understanding How We Integrate Salesforce with Mailchimp**
+  - [The Exclusive Campaign Tracker Model and How It Works](The-Exclusive-Campaign-Tracker-Model-and-How-It-Works)
+  - [List of Automation Names; Their Structure, and Their Segmentations](List-of-Automation-Names;-their-Structure,-and-their-Segmentations)
 
 - **Campaign Management in Mailchimp**
   - [Triggering Mailchimp Campaigns](Triggering-Mailchimp-Campaigns)
   - [MailChimp Step-by-Step Guide: Creating and Running a Classic Automation](Mailchimp-Step-by-Step-Guide-Creating-and-Running-a-Classic-Automation)
 
-- **Advanced Mailchimp Features**
-  - [The Exclusive Campaign Tracker Model and How It Works](The-Exclusive-Campaign-Tracker-Model-and-How-It-Works)
-  - [List of Automation Names; Their Structure, and Their Segmentations](List-of-Automation-Names;-their-Structure,-and-their-Segmentations)
+- **Understanding Mailchimp Bounces**
+  - [Seeing the Difference Between Hard and Soft Bounces on MC vs Other Areas](Seeing-the-Difference-Between-Hard-and-Soft-Bounces-on-MC-vs-Other-Areas)
 
 ***
 
