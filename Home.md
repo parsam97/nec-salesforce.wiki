@@ -17,7 +17,7 @@ Welcome to the nec-salesforce wiki!
 * How to rectify an incorrect audit
 * How to create a list view and bulk edit any kind of record
 ### 2021 migration period
-* [[What is Prospect Migration?|What-is-Prospect-Migration%3F]]
+* [[What is Prospect Migration|What-is-Prospect-Migration]]
 * Not linked yet - [Prospect migration instructions](https://nec.lightning.force.com/lightning/r/0D53W000018shxjSAA/view)
 ***
 # Marketing documentation
