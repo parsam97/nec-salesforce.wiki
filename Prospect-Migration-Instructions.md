@@ -17,11 +17,8 @@ When migrating an individual, the system creates one interaction record 📋 whi
 - Now, the system makes a callout to Mailchimp 🐒, Outlook 💌, OneDrive 🗂 (or the server), and Gravity Forms.
 - OneDrive issue - sometimes, OneDrive search fails to work as intended (like a lot of Microsoft products 🙊) and cannot find the folder you created with the email address. In this case, you should attach the documents yourself by uploading all docs to the Files related list in the Related tab of the migration interaction record 📋 (see image below)
 
-<<<<<<< HEAD
-=======
 ![image](https://github.com/parsam97/nec-salesforce/assets/32430185/2b0fbe55-ba43-45fe-9e39-6ea4f6e9e778)
 
->>>>>>> 638e7805790810a0b5188ac701adcc5ed82c5bf1
 ## 🔴 If the Email Address Already Exists in Salesforce
 - At this point, you will be informed of it if:
   - You have previously attempted migration of this email address - this is indicated by a pre-existing migration interaction record 📋
