@@ -17,7 +17,7 @@ Welcome to the nec-salesforce wiki!
 * How to rectify an incorrect audit
 * How to create a list view and bulk edit any kind of record
 ### 2021 migration period
-* [[Prospect Migration and How To|Prospect-Migration-Instructions]]
+* [[Prospect Migration and How To|Prospect-Migration-and-How-To]]
 
 # Marketing documentation
 ### Mailchimp Use
