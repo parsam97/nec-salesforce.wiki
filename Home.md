@@ -17,14 +17,9 @@ Welcome to the nec-salesforce wiki!
 * How to rectify an incorrect audit
 * How to create a list view and bulk edit any kind of record
 ### 2021 migration period
-<<<<<<< HEAD
-* [[What is prospect migration?|What-is-Prospect-Migration%3F]]
-* [[Prospect migration instructions|Prospect-Migration-Instructions]]
-=======
 * [[What is Prospect Migration|What-is-Prospect-Migration]]
-* Not linked yet - [Prospect migration instructions](https://nec.lightning.force.com/lightning/r/0D53W000018shxjSAA/view)
->>>>>>> 638e7805790810a0b5188ac701adcc5ed82c5bf1
-***
+* [[Prospect migration instructions|Prospect-Migration-Instructions]]
+
 # Marketing documentation
 ### Mailchimp Use
 * Seeing the difference between hard and soft bounces on MC vs other areas?
